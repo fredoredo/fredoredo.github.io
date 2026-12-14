@@ -27,9 +27,7 @@
 /* --- ELEMENTS --- */
 body {
     font-family: "PlexMono-Regular";
-    /* margin: 2em auto; */
     max-width: 820px;
-    /* margin: 40px; */
     margin: 2.5em;
     text-align: justify;
     text-justify: inter-word;
@@ -53,8 +51,8 @@ li::marker {
     font-family: "PlexMono-Italic";
 }
 
-/* @media only screen and (max-width: 620px) {
+@media only screen and (max-width: 920px) {
     body {
-        width: 100%;
+        margin: 1em;
     }
-} */
+}
